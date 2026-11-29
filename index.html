@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SmartTools24 offers free, fast online tools for PDF, images, text, calculations, QR codes and developers.">
+<meta name="keywords" content="free online tools, word counter, image compressor, QR generator, JSON formatter, EMI calculator">
+<meta name="theme-color" content="#1769e8"><title>SmartTools24 — Free Online Tools</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" defer></script><script src="js/app.js" defer></script>
+</head><body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">S</span> SmartTools<span>24</span></a><nav><a href="#tools">All tools</a><a href="#about">About</a></nav><a class="top-cta" href="#tools">Explore tools <b>↗</b></a></header>
+<main><section class="hero"><div class="eyebrow"><span></span> SIMPLE. SMART. FREE.</div><h1>Everyday tools.<br><span>One smart place.</span></h1><p>Useful online tools to get things done faster. No signup, no fuss — just open and use.</p><a class="primary-btn" href="#tools">Explore all tools <span>→</span></a><div class="hero-note">✦ Free to use&nbsp;&nbsp; · &nbsp;&nbsp;Private browser-based processing&nbsp;&nbsp; · &nbsp;&nbsp;Works worldwide</div></section>
+<section class="tools-section" id="tools"><div class="section-heading"><div><div class="eyebrow">THE TOOLBOX</div><h2>Find the right tool</h2><p>Pick a tool and get started instantly.</p></div><input id="toolSearch" class="search" type="search" placeholder="⌕  Search tools..." aria-label="Search tools"></div>
+<div class="category-row"><button class="chip active" data-filter="all">All tools</button><button class="chip" data-filter="text">Text</button><button class="chip" data-filter="calculator">Calculators</button><button class="chip" data-filter="image">Images</button><button class="chip" data-filter="developer">Developer</button><button class="chip" data-filter="pdf">PDF</button><button class="chip" data-filter="utility">Utilities</button></div>
+<div class="tool-grid">
+<article class="tool-card" data-category="text" data-name="word counter"><div class="tool-icon blue">Aa</div><h3>Word Counter</h3><p>Count words, characters, sentences and paragraphs.</p><button data-open="word">Open tool <span>↗</span></button></article>
+<article class="tool-card" data-category="text" data-name="case converter"><div class="tool-icon violet">Aa</div><h3>Case Converter</h3><p>Convert text to uppercase, lowercase and title case.</p><button data-open="case">Open tool <span>↗</span></button></article>
+<article class="tool-card" data-category="developer" data-name="json formatter"><div class="tool-icon mint">{ }</div><h3>JSON Formatter</h3><p>Format and validate JSON data with ease.</p><button data-open="json">Open tool <span>↗</span></button></article>
+<article class="tool-card" data-category="calculator" data-name="percentage calculator"><div class="tool-icon orange">%</div><h3>Percentage Calculator</h3><p>Calculate percentages and percentage changes.</p><button data-open="percentage">Open tool <span>↗</span></button></article>
+<article class="tool-card" data-category="calculator" data-name="age calculator"><div class="tool-icon pink">⌁</div><h3>Age Calculator</h3><p>Calculate age from your date of birth.</p><button data-open="age">Open tool <span>↗</span></button></article>
+<article class="tool-card" data-category="calculator" data-name="emi calculator"><div class="tool-icon blue">₹</div><h3>EMI Calculator</h3><p>Estimate monthly loan payments and interest.</p><button data-open="emi">Open tool <span>↗</span></button></article>
+<article class="tool-card" data-category="image" data-name="image compressor"><div class="tool-icon orange">▧</div><h3>Image Compressor</h3><p>Reduce image file size in your browser.</p><button data-open="compress">Open tool <span>↗</span></button></article>
+<article class="tool-card" data-category="image" data-name="image resizer"><div class="tool-icon violet">↗</div><h3>Image Resizer</h3><p>Resize an image to your required dimensions.</p><button data-open="resize">Open tool <span>↗</span></button></article>
+<article class="tool-card" data-category="utility" data-name="qr code generator"><div class="tool-icon mint">▦</div><h3>QR Code Generator</h3><p>Create a QR code from text or a website link.</p><button data-open="qr">Open tool <span>↗</span></button></article>
+<article class="tool-card" data-category="pdf" data-name="pdf merger"><div class="tool-icon pink">▤</div><h3>PDF Merger</h3><p>Combine multiple PDF files into one document.</p><button data-open="pdf">Open tool <span>↗</span></button></article>
+</div></section>
+<section class="trust" id="about"><div><div class="eyebrow">WHY SMARTTOOLS24</div><h2>Simple tools that respect your time.</h2></div><div class="trust-items"><div><b>⚡</b><h3>Fast & simple</h3><p>Clean interfaces that help you finish tasks quickly.</p></div><div><b>🔒</b><h3>Privacy-minded</h3><p>Most tools process your files locally in your browser.</p></div><div><b>🌍</b><h3>Made for everyone</h3><p>Free online utilities accessible from anywhere.</p></div></div></section>
+</main><footer><a class="brand" href="#"><span class="brand-mark">S</span> SmartTools<span>24</span></a><p>Useful tools for everyday tasks.</p><small>© <span id="year"></span> SmartTools24. All rights reserved.</small><div class="footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></div></footer>
+<div class="modal-backdrop" id="toolModal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-head"><div><div class="eyebrow">SMARTTOOLS24 TOOL</div><h2 id="modalTitle">Tool</h2></div><button class="close" id="closeModal" aria-label="Close">×</button></div><div id="toolBody"></div></section></div>
+</body></html>
